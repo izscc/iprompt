@@ -1,0 +1,17 @@
+{
+  "name": "agy-iprompt",
+  "displayName": "iPrompt",
+  "version": "1.0.0",
+  "description": "Real-time prompt library matching with 3-slot composer preview, pinned input history, and full import/export workbench for Antigravity.",
+  "author": {
+    "name": "izscc",
+    "url": "https://github.com/izscc"
+  },
+  "homepage": "https://github.com/izscc/iprompt",
+  "repository": "https://github.com/izscc/iprompt",
+  "logo": "assets/logo.svg",
+  "suggestedPrompts": [
+    "管理我的 Prompt 库",
+    "查看或导出 iPrompt 配置"
+  ]
+}
