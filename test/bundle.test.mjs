@@ -14,6 +14,8 @@ test('buildClientBundle produces syntactically valid JS without ESM syntax lefto
   assert.ok(source.includes('__agyIPromptHost'));
   assert.ok(source.includes('data-agy-iprompt-root'));
   assert.ok(!source.includes('__agyPowertoolsHost'));
+  assert.ok(source.includes('startNewPromptDraft'));
+  assert.ok(source.includes('.agy-iprompt-list-popover .agy-iprompt-scroll'));
 });
 
 test('isHubTarget identifies Antigravity loopback page targets only', () => {

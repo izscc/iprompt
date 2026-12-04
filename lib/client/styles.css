@@ -380,8 +380,11 @@
 }
 
 .agy-iprompt-scroll {
-  max-height: 310px;
   overflow-y: auto;
+}
+
+.agy-iprompt-list-popover .agy-iprompt-scroll {
+  max-height: 310px;
 }
 
 .agy-iprompt-scroll::-webkit-scrollbar {
