@@ -20,9 +20,13 @@ test('buildClientBundle produces syntactically valid JS without ESM syntax lefto
   assert.ok(source.includes('extractProjectNameFromTitle'));
 });
 
-test('isHubTarget identifies Antigravity loopback page targets only', () => {
+test('isHubTarget identifies Antigravity loopback http and https page targets only', () => {
   assert.equal(isHubTarget({ type: 'page', url: 'https://127.0.0.1:54321/c/abc', title: 'iprompt - Antigravity' }), true);
+  assert.equal(isHubTarget({ type: 'page', url: 'http://127.0.0.1:54321/c/abc', title: 'iprompt - Antigravity' }), true);
+  assert.equal(isHubTarget({ type: 'page', url: 'http://localhost:54321/customizations', title: 'Antigravity' }), true);
   assert.equal(isHubTarget({ type: 'page', url: 'https://localhost:54321/customizations', title: 'Antigravity' }), true);
-  assert.equal(isHubTarget({ type: 'iframe', url: 'https://127.0.0.1:54321/', title: 'Antigravity' }), false);
+  assert.equal(isHubTarget({ type: 'page', url: 'http://[::1]:54321/', title: 'Antigravity' }), true);
+  assert.equal(isHubTarget({ type: 'iframe', url: 'http://127.0.0.1:54321/', title: 'Antigravity' }), false);
+  assert.equal(isHubTarget({ type: 'page', url: 'http://example.com/', title: 'Antigravity' }), false);
   assert.equal(isHubTarget({ type: 'page', url: 'https://example.com/', title: 'Antigravity' }), false);
 });

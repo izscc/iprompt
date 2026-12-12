@@ -1,6 +1,6 @@
 {
   "name": "agy-iprompt",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Real-time prompt matcher, 3-slot composer preview bar, pinned input history, and full prompt workbench for Antigravity.",
   "license": "MIT",
   "homepage": "https://github.com/izscc/iprompt",
